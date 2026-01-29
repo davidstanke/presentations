@@ -1,2 +1,2 @@
 # presentations
-Publicly available presentation artifacts.
+[Build Better, Faster, with Gemini Enterprise](BuildBetterFasterWithGeminiEnterprise.pdf)
